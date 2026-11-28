@@ -151,7 +151,7 @@ Run these in the terminal. Each one should end with a pass message.
 
 ## Live site
 
-The screens are deployed on Netlify at **https://design.shivanirawat.in** (settings in `netlify.toml`). Every push to `main` redeploys it. Direct links:
+The screens are deployed on Vercel at **https://design.shivanirawat.in** (also https://role-based-design-system.vercel.app; settings in `vercel.json`). Every push to `main` redeploys it. Direct links:
 
 - Components: `/?view=components`
 - Pending Dev Keys: `/?view=screen-keys`
