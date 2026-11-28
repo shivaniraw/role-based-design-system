@@ -2,6 +2,8 @@
 
 A ready-made set of building blocks (buttons, fields, tables, pop-ups and more) for OneHub's admin screens. They are coded to match the Figma components in **TMS Design System**.
 
+**[See the deployed screens → design.shivanirawat.in](https://design.shivanirawat.in)**
+
 ## Why this exists
 
 Designers can ask an AI tool to build a screen. The code it writes is usually messy, so developers can't use it. This project fixes that:
