@@ -4,6 +4,7 @@ import { Checkbox, OptionBox } from "./Checkbox";
 import { NewBadge } from "./badges/NewBadge";
 import { BaseIconButton } from "./icon-buttons/BaseIconButton";
 import { CopyKeyButton } from "./icon-buttons/CopyKeyButton";
+import { Box } from "../primitives/Box";
 import { TextArea, TextField } from "./Field";
 import { Listbox, type SelectOption } from "./select/Listbox";
 
@@ -169,14 +170,17 @@ export function InputCell({
   error?: boolean;
   onChange: (value: string) => void;
 }) {
+  // Box grow lets the field shrink to the column (an input's natural width is wider than most columns).
   return (
-    <TextField
-      ariaLabel={ariaLabel}
-      value={value}
-      placeholder={placeholder}
-      status={error ? "error" : value === "" ? "prompt" : "default"}
-      onChange={onChange}
-    />
+    <Box inset="none" grow>
+      <TextField
+        ariaLabel={ariaLabel}
+        value={value}
+        placeholder={placeholder}
+        status={error ? "error" : value === "" ? "prompt" : "default"}
+        onChange={onChange}
+      />
+    </Box>
   );
 }
 
