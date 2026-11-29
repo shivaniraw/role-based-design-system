@@ -97,7 +97,7 @@ centered on the title line. The version line sits 12px (`related`) under the tit
 | Modal | 40 all round, region 44 | 32 above the title, 20 between header/form/footer, 20 below the buttons; buttons centered (20 above and below) in a full-width bar with a soft top shadow (29 Nov) |
 | Language selector (FR) | 20 Medium, Selector shadow | Same border, shadow and 14 Regular text as every dropdown; keeps its 46 tall pill shape (29 Nov) |
 | Table dropdown (`DropdownCell`) border/shadow | #BDBDBD, Dropdown shadow | Identical to every other dropdown: #E0E0E0, Input shadow (29 Nov) |
-| Dev key markers | — | Updated: 10px green dot centered on the chip's top-right corner. New: 38 x 21 #FFCC00 pill, white 12 Bold, 15 above the chip and 5 past its right edge. Both float; nothing moves (29 Nov) |
+| Dev key markers | — | Updated: 10px green dot centered on the chip's top-right corner. New: 38 x 21 #FFCC00 pill, white 12 Bold, 12 above the chip and 5 past its right edge. Both float; nothing moves (29 Nov) |
 | Chevron, lock and globe icons | 24 (20 in selects) | 20 x 20 everywhere (29 Nov) |
 | Dev key input in a table | its own 42 tall input | the shared TextField: 40 tall, same border, padding and text as every input (29 Nov) |
 | Tab label (`text-tab`) | 18 Medium | 16, then 14 Medium (29 Nov): Pending Dev Keys, Active Translations, Archived |

@@ -199,7 +199,7 @@ export function CheckboxCell({
 /**
  * A developer key shown as a chip with a "copy key" button.
  * `flag` marks keys that changed recently (Figma): "updated" is a 10px green dot centered on the chip's top-right corner;
- * "new" is the yellow "New" pill, 5 past the chip's right edge and overlapping its top edge by 6. Both float, so the chip,
+ * "new" is the yellow "New" pill, 5 past the chip's right edge and overlapping its top edge by 9. Both float, so the chip,
  * the row and the copy button don't move.
  */
 export function DevKeyCell({
