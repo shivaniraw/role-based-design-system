@@ -1,3 +1,5 @@
+// BASE: LeftNav (its nav items) and TopBar draws its own native controls on purpose and is the base for itself (no other component
+// may draw one). Listed in BASE_FILES in eslint.config.js.
 import type { ReactNode } from "react";
 import { Icon, type IconName } from "../icons";
 import { cx } from "../lib/cx";

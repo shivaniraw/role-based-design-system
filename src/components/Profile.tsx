@@ -1,3 +1,5 @@
+// BASE: ProfileMenu draws its own native controls on purpose and is the base for itself (no other component
+// may draw one). Listed in BASE_FILES in eslint.config.js.
 import { Icon } from "../icons";
 import { Stack } from "../primitives/Stack";
 import { BaseText } from "../primitives/text/BaseText";

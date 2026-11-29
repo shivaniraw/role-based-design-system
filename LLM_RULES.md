@@ -12,6 +12,7 @@ You build screens ONLY from the OneHub design system. Read `manifest.json` first
    - Badges: `VersionBadge`, `CountBadge`, `NewBadge`. Messages: `ErrorBanner`, `SuccessBanner`, `ErrorToast`, `SuccessToast`.
    - Text: `PageTitle`, `SectionHeading`, `BodyText`, `EmptyMessage`, `MetaText`, `GroupLabel`.
 4. `BaseButton`, `BaseIconButton`, `BaseBadge`, `BaseNotification` and `BaseText` are internal. They hold the shared styles, are never exported and are never used in a screen.
+   Inside the design system, every component inherits a base. Only the bases draw native `<button>`, `<input>`, `<textarea>` or `<select>`: the Base* files, TextField/TextArea (`Field.tsx`), `Listbox`, `Checkbox`, `FileUpload`, and `Tabs`, `LeftNav` and `ProfileMenu`, which are their own bases. `npm run lint` (`onehub/no-raw-controls`) fails otherwise. If no base fits, stop and ask before creating one.
 5. All layout goes through `Stack`, `Inline`, `Split`, `Box`, `Page`, with `relation` and `inset` roles.
 6. If no role component fits, STOP and report `needs-new-role-component: <Name> - <what it does>`. A new role is added to the design system as a new component that wraps its Base (for example `buttons/ExportButton.tsx`). Never reuse a role for a different job and never invent a value.
 7. Run `npm run check:screen` before you finish. It must pass.

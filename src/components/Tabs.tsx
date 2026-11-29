@@ -1,3 +1,5 @@
+// BASE: Tabs draws its own native controls on purpose and is the base for itself (no other component
+// may draw one). Listed in BASE_FILES in eslint.config.js.
 import { useRef, type KeyboardEvent } from "react";
 import { cx } from "../lib/cx";
 import { BaseBadge } from "./badges/BaseBadge";

@@ -29,21 +29,51 @@ export interface ButtonStateProps {
   onClick?: MouseEventHandler<HTMLButtonElement>;
 }
 
+/**
+ * Split buttons (PublishButton): two BaseButtons side by side that read as one.
+ * start - the label half, square on its right side
+ * end   - the chevron half, square on its left side, with a 1px darker divider
+ */
+const JOINED = {
+  start: "rounded-r-none",
+  end: "rounded-l-none border-l border-action-pressed disabled:border-action-hover",
+} as const;
+
 interface BaseButtonProps extends ButtonStateProps {
   look: ButtonLook;
-  children: ReactNode;
+  /** Optional only for an icon-only half of a split button, which then needs ariaLabel. */
+  children?: ReactNode;
   iconLeading?: IconName;
   iconTrailing?: IconName;
+  joined?: keyof typeof JOINED;
+  ariaLabel?: string;
+  /** For buttons that open a menu. */
+  opensMenu?: { open: boolean };
 }
 
-export function BaseButton({ look, children, iconLeading, iconTrailing, disabled, loading, type = "button", onClick }: BaseButtonProps) {
+export function BaseButton({
+  look,
+  children,
+  iconLeading,
+  iconTrailing,
+  disabled,
+  loading,
+  type = "button",
+  onClick,
+  joined,
+  ariaLabel,
+  opensMenu,
+}: BaseButtonProps) {
   return (
     <button
       type={type}
       disabled={disabled || loading}
       aria-busy={loading || undefined}
+      aria-label={ariaLabel}
+      aria-haspopup={opensMenu ? "menu" : undefined}
+      aria-expanded={opensMenu ? opensMenu.open : undefined}
       onClick={onClick}
-      className={cx(BUTTON_SHAPE, BUTTON_LOOK[look])}
+      className={cx(BUTTON_SHAPE, BUTTON_LOOK[look], joined && JOINED[joined])}
     >
       {loading ? <Icon name="spinner" spin /> : iconLeading ? <Icon name={iconLeading} /> : null}
       {children}

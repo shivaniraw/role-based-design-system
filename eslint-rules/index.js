@@ -162,9 +162,31 @@ const noRawValues = {
   },
 };
 
+const RAW_CONTROLS = new Set(["button", "input", "textarea", "select"]);
+
+const noRawControls = {
+  meta: {
+    type: "problem",
+    schema: [],
+    messages: {
+      raw: "Raw <{{tag}}> in a design-system component. Inherit a base instead (BaseButton, BaseIconButton, BaseMenuItem, TextField / TextArea, Listbox, Checkbox...). Only the bases draw native controls. If no base fits, stop and ask before creating one.",
+    },
+  },
+  create(context) {
+    return {
+      JSXOpeningElement(node) {
+        if (node.name.type === "JSXIdentifier" && RAW_CONTROLS.has(node.name.name)) {
+          context.report({ node, messageId: "raw", data: { tag: node.name.name } });
+        }
+      },
+    };
+  },
+};
+
 export default {
   meta: { name: "onehub-ds" },
   rules: {
+    "no-raw-controls": noRawControls,
     "no-off-system-classes": noOffSystemClasses,
     "no-class-or-style-props": noClassOrStyleProps,
     "no-raw-elements": noRawElements,

@@ -4,6 +4,19 @@ import globals from "globals";
 import { defineConfig } from "eslint/config";
 import onehub from "./eslint-rules/index.js";
 
+// The bases: the only component files allowed to draw native <button>/<input>/<textarea>/<select>.
+// Every other component inherits from one of these. Tabs, LeftNav (Navigation) and ProfileMenu are their own bases.
+const BASE_FILES = [
+  "src/components/**/Base*.tsx",
+  "src/components/Field.tsx", // TextField, TextArea, SelectField
+  "src/components/select/Listbox.tsx", // every dropdown
+  "src/components/Checkbox.tsx", // Checkbox, OptionBox
+  "src/components/FileUpload.tsx",
+  "src/components/Tabs.tsx",
+  "src/components/Navigation.tsx",
+  "src/components/Profile.tsx",
+];
+
 // Files that are "screens": built only from design-system components.
 const SCREEN_FILES = [
   "src/screens/**/*.{ts,tsx}",
@@ -42,6 +55,12 @@ export default defineConfig(
         },
       ],
     },
+  },
+  {
+    // Components must inherit a base instead of drawing their own controls.
+    files: ["src/components/**/*.tsx", "fixtures/violations/v9-component-raw-control.tsx"],
+    ignores: BASE_FILES,
+    rules: { "onehub/no-raw-controls": "error" },
   },
   {
     files: ["scripts/**", "eslint-rules/**", "eslint.config.js", "vite.config.ts"],
