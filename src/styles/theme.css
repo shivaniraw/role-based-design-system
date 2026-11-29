@@ -146,6 +146,7 @@
 
   --color-brand-red: #ea4335; /* avatar ring only */
   --color-brand-yellow: #fbbc05;
+  --color-badge-new: #fbbc05; /* Figma: "New" pill on a new developer key (dark text on it) */
   --color-brand-green: #34a853;
 
   --color-overlay: rgb(0 0 0 / 0.4);

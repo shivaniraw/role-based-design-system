@@ -7,6 +7,8 @@ const LOOK = {
   label: "h-badge-h rounded-badge bg-neutral-surface px-inset-badge-x text-text-secondary",
   /** Green pill with white text. */
   positive: "h-badge-h rounded-pill bg-feedback-success px-inset-badge-x text-on-action",
+  /** Yellow pill with dark text: something new. */
+  attention: "h-badge-h rounded-pill bg-badge-new px-inset-badge-x text-text",
   /** Figma Tab badge: 22 x 22, radius 10, Medium 14 white on #999999. */
   count: "h-count-badge min-w-count-badge justify-center rounded-control bg-badge-muted px-subtext text-body text-on-action",
   /** Same, blue (the active tab). */
