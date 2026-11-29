@@ -50,7 +50,7 @@
     "panel": {
       "$type": "dimension",
       "$value": { "value": 40, "unit": "px" },
-      "$description": "All sides of a modal; top/bottom of a card."
+      "$description": "Sides of a modal (top 36 and bottom 20 are modal exceptions); top/bottom of a card."
     },
     "container-x": {
       "$type": "dimension",
@@ -131,13 +131,23 @@
       "$type": "dimension",
       "$value": { "value": 20, "unit": "px" },
       "$description": "Exception. Header → form → footer inside a modal (29 Nov). Cards still use region 44."
+    },
+    "inset-top": {
+      "$type": "dimension",
+      "$value": { "value": 36, "unit": "px" },
+      "$description": "Exception. Above the modal title (29 Nov)."
+    },
+    "inset-bottom": {
+      "$type": "dimension",
+      "$value": { "value": 20, "unit": "px" },
+      "$description": "Exception. Below the modal's buttons (29 Nov)."
     }
   },
   "modal-footer": {
     "inset-y": {
       "$type": "dimension",
       "$value": { "value": 8, "unit": "px" },
-      "$description": "Exception. Top/bottom of the modal's footer wrapper. Intentional, keep it."
+      "$description": "Exception. Top of the modal's footer wrapper (8 above the buttons). Intentional, keep it."
     }
   }
 }

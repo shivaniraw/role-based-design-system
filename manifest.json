@@ -100,7 +100,7 @@
   "insets": {
     "page": "36 all sides: the page frame (use <Page>)",
     "pageX": "36 left/right: the header",
-    "panel": "40 all sides: a modal",
+    "panel": "40: sides of a modal (Modal sets 36 above the title and 20 below the buttons)",
     "container": "16 across / 14 down: boxes that hold other things (sidebar)",
     "control": "22 across / 10 down: nav items, text areas",
     "controlX": "22 left/right: logo row, headings such as All Apps",
