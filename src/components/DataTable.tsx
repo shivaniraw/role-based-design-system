@@ -56,7 +56,7 @@ export function DataTable<Row>({ columns, rows, getRowKey, ariaLabel, emptyMessa
                 key={column.key}
                 role="columnheader"
                 className={cx(
-                  "flex min-w-zero items-center gap-attached px-inset-container-x text-input font-medium tracking-tight text-on-action",
+                  "flex min-w-zero items-center gap-attached px-inset-container-x text-table-header font-medium tracking-tight text-on-action",
                   index !== last && "border-r border-on-action",
                 )}
               >

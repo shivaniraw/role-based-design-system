@@ -42,7 +42,7 @@ export interface NavEntry {
 }
 
 /**
- * Figma: Nav tabs (32:55). 46 tall, 22 side padding, 24 icon + 12 gap + 18px Regular #424242 (`text-nav-item`).
+ * Figma: Nav tabs (32:55). 46 tall, 22 side padding, 24 icon + 12 gap + 14px Medium #424242 (`text-nav-item`).
  * Selected: #F2F7FF fill, radius 8, blue text and icon.
  */
 function NavItem({ entry, selected, onSelect }: { entry: NavEntry; selected: boolean; onSelect: (id: string) => void }) {
@@ -57,7 +57,7 @@ function NavItem({ entry, selected, onSelect }: { entry: NavEntry; selected: boo
       )}
     >
       <Icon name={entry.icon} />
-      <span className="min-w-zero grow truncate text-nav-item tracking-nav">{entry.label}</span>
+      <span className="min-w-zero grow truncate text-nav-item font-medium tracking-nav">{entry.label}</span>
     </button>
   );
 }

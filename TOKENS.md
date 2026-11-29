@@ -3,7 +3,7 @@
 ## Confirmed
 - Spacing: all 8 gap relations and 9 insets and the 6 exceptions, from the OneHub spacing doc.
 - Brand blue `#4285F4` (you confirmed).
-- `#F6F6F6` neutral surface, `#424242` secondary text, radius 10, "Button/16 Medium" (read from Figma variables on Base Button).
+- `#F6F6F6` neutral surface, `#424242` secondary text, radius 10, "Button/14 Medium" (read from Figma variables on Base Button; was 16 until 29 Nov).
 - Heights from Figma components: button 44, tab 56, top bar 72, avatar 44, left nav 330 wide.
 
 ## Approximated from screenshots (verify against the Figma variables export)
@@ -58,7 +58,7 @@ Language, Error, Success, Checkbox On/Off).
 One spacing change follows Figma: "All Apps" to the nav list is now `group` (Figma 30), not `related`.
 
 ## Side nav type
-Nav item labels are 18px (`text-nav-item`); the "All Apps" heading is 20px (`title` text role). The language
+Nav item labels are 14px Medium (`text-nav-item`); the "All Apps" heading is 20px (`title` text role). The language
 selector is 20px.
 
 ## Top bar type
@@ -80,8 +80,10 @@ centered on the title line. The version line sits 12px (`related`) under the tit
 | Table thumbnail (`screenshot`) | 31 x 62 | 31 x 48 (6 above and below) |
 | Left nav width (`nav-w`) | 379 | 330 |
 | Title style (`text-title`) | 20 Medium | 18 Medium: brand name, page title, modal title |
-| Nav tab text (`text-nav-item`) | 18 Regular | 18 Regular (matches the Figma style) |
+| Nav tab text (`text-nav-item`) | 18 Regular | 14 Medium (29 Nov) |
 | Table dropdown (`DropdownCell`) | 16 Regular | 14 Regular (`text-body`), menu options too |
+| Input text (`text-input`) | 16 Regular | 14 Regular (29 Nov): inputs, selects, text areas. Table header keeps 16 Medium as `text-table-header` |
+| CTA text (`text-button`) | 16 Medium | 14 Medium (29 Nov): every button |
 | Tab label (`text-tab`) | 18 Medium | 16 Medium: Pending Dev Keys, Active Translations, Archived |
 | "All Apps" heading | 20 | Label 14 Medium, muted (as in Figma) |
 | Upload box (`upload-h`) | 100 | 140 |

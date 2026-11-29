@@ -177,7 +177,7 @@
 
   --text-large: 20px; /* 20 Regular/Medium: top bar breadcrumb, app selector, avatar letter */
   --text-large--line-height: 1.25;
-  --text-nav-item: 18px; /* Figma: Nav tab/18 Regular: side nav item labels */
+  --text-nav-item: 14px; /* Figma: Nav tab/14 Medium: side nav item labels */
   --text-nav-item--line-height: 1.25;
   --text-title: 18px; /* Figma: Title/18 Medium: brand name, page title, modal title */
   --text-title--line-height: 1.25;
@@ -185,9 +185,11 @@
   --text-heading--line-height: 1.25;
   --text-tab: 16px; /* Figma: Tab/16 Medium: tab labels */
   --text-tab--line-height: 1.25;
-  --text-input: 16px; /* Figma: Input/16 Regular, Table/Header 16 Medium */
+  --text-input: 14px; /* Figma: Input/14 Regular: text inside inputs, selects and text areas */
   --text-input--line-height: 1.3;
-  --text-button: 16px; /* Figma: Button/16 Medium */
+  --text-table-header: 16px; /* Figma: Table/Header 16 Medium */
+  --text-table-header--line-height: 1.3;
+  --text-button: 14px; /* Figma: Button/14 Medium: every CTA */
   --text-button--line-height: 1;
   --text-body: 14px; /* Figma: Body/14 Regular, Label/14 Medium */
   --text-body--line-height: 1.3;
