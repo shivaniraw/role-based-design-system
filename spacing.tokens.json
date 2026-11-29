@@ -50,7 +50,7 @@
     "panel": {
       "$type": "dimension",
       "$value": { "value": 40, "unit": "px" },
-      "$description": "Sides of a modal (top 36 and bottom 20 are modal exceptions); top/bottom of a card."
+      "$description": "Sides of a modal (top 32 and bottom 20 are modal exceptions); top/bottom of a card."
     },
     "container-x": {
       "$type": "dimension",
@@ -134,7 +134,7 @@
     },
     "inset-top": {
       "$type": "dimension",
-      "$value": { "value": 36, "unit": "px" },
+      "$value": { "value": 32, "unit": "px" },
       "$description": "Exception. Above the modal title (29 Nov)."
     },
     "inset-bottom": {
@@ -146,8 +146,8 @@
   "modal-footer": {
     "inset-y": {
       "$type": "dimension",
-      "$value": { "value": 8, "unit": "px" },
-      "$description": "Exception. Top of the modal's footer wrapper (8 above the buttons). Intentional, keep it."
+      "$value": { "value": 20, "unit": "px" },
+      "$description": "Exception. Inside the modal's button bar, above the buttons (29 Nov). 20 below them too."
     }
   }
 }

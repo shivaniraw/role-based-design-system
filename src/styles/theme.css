@@ -58,9 +58,9 @@
   --spacing-option-card-x: 6px;
   --spacing-option-card-y: 8px;
   --spacing-card-x: 26px;
-  --spacing-modal-footer-y: 8px;
+  --spacing-modal-footer-y: 20px; /* top of the modal's button bar, above the buttons (29 Nov) */
   --spacing-modal-gap: 20px; /* Figma: header → form → footer inside a modal */
-  --spacing-modal-top: 36px; /* Figma: above the modal title */
+  --spacing-modal-top: 32px; /* Figma: above the modal title */
   --spacing-modal-bottom: 20px; /* Figma: below the modal buttons */
   --spacing-nav-label-top: 8px; /* Figma: top padding of the "All Apps" frame in the left nav */
   --spacing-status-dot: 10px; /* Figma: green "recently updated" dot on a dev key chip */
@@ -77,7 +77,7 @@
   --spacing-textarea-h: 68px; /* Figma: Textarea Field */
   --spacing-tab-h: 56px; /* Figma: Tab */
   --spacing-topbar-h: 56px; /* Figma: Top Bar */
-  --spacing-row-h: 60px; /* Figma: Table Cell */
+  --spacing-row-h: 70px; /* Figma: Table Cell (29 Nov) */
   --spacing-header-row-h: 50px; /* Figma: Table Header Cell, one line of 14 Medium */
   --spacing-icon: 24px; /* Figma: Icon/* frame */
   --spacing-icon-sm: 16px;
@@ -88,7 +88,7 @@
   --spacing-nav-w: 232px; /* Figma: Left Nav bar */
   --spacing-nav-item-h: 46px; /* Figma: Nav tabs, 46 in both states */
   --spacing-modal-w: 784px; /* Figma: 704 form + 40 panel inset each side */
-  --spacing-screenshot-w: 28px; /* Figma: table thumbnail 28 x 48, 6 above and below in a 60 row */
+  --spacing-screenshot-w: 28px; /* Figma: table thumbnail 28 x 48, centered in a 70 row (11 above and below) */
   --spacing-screenshot-h: 48px;
   --spacing-badge-h: 22px;
   --spacing-version-h: 32px; /* Figma: version pill */
@@ -171,6 +171,7 @@
   --radius-pill: 9999px;
 
   /* ---- Shadows (Figma effect styles) ---- */
+  --shadow-modal-footer: 0 -4px 12px rgb(0 0 0 / 0.08); /* the modal's button bar: marks it as its own section */
   --shadow-card: 0 1px 4px rgb(0 0 0 / 0.12);
   --shadow-popover: 0 8px 24px rgb(0 0 0 / 0.16);
   --shadow-input: 0 0 2px rgb(0 0 0 / 0.1); /* Figma: Shadow/Input */

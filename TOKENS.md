@@ -76,7 +76,7 @@ centered on the title line. The version line sits 12px (`related`) under the tit
 ## Pulled from Figma (24 Nov)
 | What | Before | Now |
 |---|---|---|
-| Table row height (`row-h`) | 80 | 60, content centered, no vertical padding |
+| Table row height (`row-h`) | 80 | 60, then 70 (29 Nov), content centered, no vertical padding |
 | Table thumbnail (`screenshot`) | 31 x 62 | 31 x 48, then 28 x 48 empty grey placeholder (29 Nov) |
 | Table header (`header-row-h`, `text-table-header`) | 67, 16 Medium | 50, 14 Medium, always one line; Sr. No. centered (29 Nov) |
 | Active Translations env columns | `sm` 126 | `env` 182, so "Apply on Pre-Prod Env" fits on one line (29 Nov) |
@@ -94,6 +94,7 @@ centered on the title line. The version line sits 12px (`related`) under the tit
 | Avatar (`avatar`) | 44 | 30 x 30, letter 14 Medium (29 Nov) |
 | Breadcrumb page name (`text-breadcrumb`) | 20 Regular | 16 Regular (29 Nov) |
 | Tabs | 28 apart, 4px selected underline, 2px grey under the rest | 12 apart (`related`), 2px selected underline, no line under the rest (29 Nov) |
+| Modal | 40 all round, region 44 | 32 above the title, 20 between header/form/footer, 20 below the buttons; buttons centered (20 above and below) in a full-width bar with a soft top shadow (29 Nov) |
 | Language selector (FR) | 20 Medium, Selector shadow | 14 Medium, no shadow (29 Nov) |
 | Dev key markers | — | Updated: 10px green dot centered on the chip's top-left corner. New: 38 x 21 #FFCC00 pill, white 12 Bold, 17 above the chip and 5 to its left. Both float; nothing moves (29 Nov) |
 | Tab label (`text-tab`) | 18 Medium | 16, then 14 Medium (29 Nov): Pending Dev Keys, Active Translations, Archived |

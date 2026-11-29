@@ -18,8 +18,9 @@ export interface ModalProps {
 
 /**
  * Modal dialog (Figma: Modal / Add Translation, 704 form + 40 panel inset = 784 wide).
- * Header, form and footer are 20 apart (`modal-gap` exception, Figma 29 Nov). 36 above the title (`modal-top`),
- * 20 below the buttons (`modal-bottom`), 40 at the sides (`panel`). Header and footer stay put; only the form scrolls
+ * Header, form and footer are 20 apart (`modal-gap` exception, Figma 29 Nov). 32 above the title (`modal-top`),
+ * 20 below the buttons (`modal-bottom`), 40 at the sides (`panel`). The buttons sit in a full-width bar with a
+ * soft top shadow (`shadow-modal-footer`). Header and footer stay put; only the form scrolls
  * when the window is short, so the rounded corners are never cut by a scrollbar.
  * Escape closes; focus is trapped and restored.
  */
@@ -73,7 +74,7 @@ export function Modal({ title, onClose, children, footer, dismissOnOverlay = fal
         aria-modal="true"
         aria-labelledby={titleId}
         tabIndex={-1}
-        className="flex max-h-full w-modal-w max-w-full flex-col gap-modal-gap overflow-hidden rounded-panel bg-surface-card pt-modal-top pb-modal-bottom shadow-popover outline-none"
+        className="flex max-h-full w-modal-w max-w-full flex-col gap-modal-gap overflow-hidden rounded-panel bg-surface-card pt-modal-top shadow-popover outline-none"
       >
         <div className="shrink-0 px-inset-panel">
           <Split
@@ -86,7 +87,8 @@ export function Modal({ title, onClose, children, footer, dismissOnOverlay = fal
           />
         </div>
         <div className="ds-scroll min-h-zero grow overflow-y-auto px-inset-panel">{children}</div>
-        <div className="shrink-0 px-inset-panel">{footer}</div>
+        {/* Button bar: full width, white, a soft shadow on top so it reads as its own section; 20 below the buttons. */}
+        <div className="relative shrink-0 bg-surface-card px-inset-panel pb-modal-bottom shadow-modal-footer">{footer}</div>
       </div>
     </div>
   );
@@ -100,8 +102,8 @@ export interface ModalFooterProps {
 }
 
 /**
- * Holds the modal-footer inset exception: 8 on top, ON TOP of the `modal-gap` (20), so the buttons sit 28 below
- * the form. Below the buttons is the modal's own 20 bottom padding (`modal-bottom`).
+ * The button bar's inside: 20 above the buttons (`modal-footer-y`) and 20 below (`modal-bottom`), so they sit
+ * centered in the shadowed bar. The bar itself starts 20 (`modal-gap`) below the form.
  */
 export function ModalFooter({ start, end }: ModalFooterProps) {
   return (

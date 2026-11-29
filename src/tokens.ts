@@ -34,7 +34,7 @@ export const INSETS = [
   "none",
   "page", // 36 all sides: page frame
   "pageX", // 36 left/right: header
-  "panel", // 40: sides of a modal (top 36 and bottom 20 are built into Modal)
+  "panel", // 40: sides of a modal (top 32 and bottom 20 are built into Modal)
   "container", // 16 x / 14 y: boxes that hold other things (sidebar)
   "control", // 22 x / 10 y: nav items, text areas
   "controlX", // 22 left/right only: logo row, "All Apps" heading
