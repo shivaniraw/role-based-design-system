@@ -9,9 +9,10 @@ import { Listbox, type SelectOption } from "./select/Listbox";
 
 /**
  * Minimum column widths from the Figma tables: 2xs 66, xs 96, sm 126, md 138, lg 174, xl 200,
- * 2xl 214, 3xl 221, 4xl 300. Columns grow evenly when there is room.
+ * 2xl 214, 3xl 221, 4xl 300, plus two named by role: mockup 191 ("UI Mockup Screenshot") and page 172 ("Page").
+ * Columns grow evenly when there is room.
  */
-export type ColumnWidth = "2xs" | "xs" | "sm" | "md" | "lg" | "xl" | "2xl" | "3xl" | "4xl";
+export type ColumnWidth = "2xs" | "xs" | "sm" | "md" | "lg" | "xl" | "2xl" | "3xl" | "4xl" | "mockup" | "page";
 
 export interface Column<Row> {
   key: string;
@@ -19,6 +20,8 @@ export interface Column<Row> {
   width: ColumnWidth;
   /** Pencil icon in the header: "edit details". */
   headerEdit?: { label: string; onClick: () => void };
+  /** Center the header label, for columns whose cells are centered (Sr. No.). */
+  headerCentered?: boolean;
   cell: (row: Row, index: number) => ReactNode;
 }
 
@@ -36,7 +39,7 @@ const track = (width: ColumnWidth) => `var(--spacing-col-${width})`;
 /**
  * Figma: Data Table (32:184).
  * - Box: radius 12, 1px #E5E7EB, clips its content.
- * - Header: 67 tall, #4C86F9, Table/Header 16 Medium white at -2%, 16 side padding, white dividers.
+ * - Header: 50 tall, #4C86F9, Table/Header 14 Medium white at -2%, 16 side padding, white dividers. Sr. No. is centered.
  * - Rows: 60 tall (content centered, no vertical padding), striped #F9FAFB / white starting grey, #E5E7EB row lines, #BABABA column dividers,
  *   12 side padding, Body/14 #333333.
  * - Wider than its card: it scrolls sideways, with the 12px scrollbar sitting below the table.
@@ -58,9 +61,10 @@ export function DataTable<Row>({ columns, rows, getRowKey, ariaLabel, emptyMessa
                 className={cx(
                   "flex min-w-zero items-center gap-attached px-inset-container-x text-table-header font-medium tracking-tight text-on-action",
                   index !== last && "border-r border-on-action",
+                  column.headerCentered && "justify-center",
                 )}
               >
-                <span className="min-w-zero grow">{column.header}</span>
+                <span className={cx(column.headerCentered ? "whitespace-nowrap text-center" : "min-w-zero grow")}>{column.header}</span>
                 {column.headerEdit ? (
                   <BaseIconButton icon="pencil" tone="onAction" label={column.headerEdit.label} onClick={column.headerEdit.onClick} />
                 ) : null}

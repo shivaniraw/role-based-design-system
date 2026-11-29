@@ -149,7 +149,7 @@ Run these in the terminal. Each one should end with a pass message.
 
 - Some sizes and colours are estimates from screenshots. `TOKENS.md` lists them.
 - The Pending Translations tab has no design yet, so it shows an empty message.
-- Table thumbnails are placeholder drawings.
+- Table thumbnails are empty grey placeholders (28 x 48), as in Figma.
 
 ## Live site
 

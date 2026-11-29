@@ -10,7 +10,7 @@ interface ActiveTranslationsTableProps {
 
 export function ActiveTranslationsTable({ rows, onChange, onCopyKey, onOpen }: ActiveTranslationsTableProps) {
   const columns: Column<ActiveRow>[] = [
-    { key: "no", header: "Sr. No.", width: "2xs", cell: (_row, index) => <NumberCell>{index + 1}</NumberCell> },
+    { key: "no", header: "Sr. No.", width: "2xs", headerCentered: true, cell: (_row, index) => <NumberCell>{index + 1}</NumberCell> },
     {
       key: "devKey",
       header: "Developer key",

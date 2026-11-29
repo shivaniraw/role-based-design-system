@@ -1,5 +1,4 @@
 import { DataTable, DropdownCell, InputCell, NumberCell, ScreenshotCell, TextCell, type Column } from "@onehub/ds";
-import sampleScreenshot from "./assets/sample-screenshot.svg";
 import { MODULES, type PendingKey } from "./data";
 
 interface PendingKeysTableProps {
@@ -12,9 +11,9 @@ interface PendingKeysTableProps {
 
 export function PendingKeysTable({ rows, duplicateKey, onChange, onEditDevKeys }: PendingKeysTableProps) {
   const columns: Column<PendingKey>[] = [
-    { key: "no", header: "Sr. No.", width: "2xs", cell: (_row, index) => <NumberCell>{index + 1}</NumberCell> },
-    { key: "shot", header: "UI Mockup Screenshot", width: "md", cell: (row) => <ScreenshotCell src={sampleScreenshot} alt={`Screenshot for ${row.page}`} /> },
-    { key: "page", header: "Page", width: "2xl", cell: (row) => <TextCell>{row.page}</TextCell> },
+    { key: "no", header: "Sr. No.", width: "2xs", headerCentered: true, cell: (_row, index) => <NumberCell>{index + 1}</NumberCell> },
+    { key: "shot", header: "UI Mockup Screenshot", width: "mockup", cell: (row) => <ScreenshotCell alt={`Screenshot for ${row.page}`} /> },
+    { key: "page", header: "Page", width: "page", cell: (row) => <TextCell>{row.page}</TextCell> },
     {
       key: "module",
       header: "Module",

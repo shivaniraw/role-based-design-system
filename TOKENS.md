@@ -77,7 +77,9 @@ centered on the title line. The version line sits 12px (`related`) under the tit
 | What | Before | Now |
 |---|---|---|
 | Table row height (`row-h`) | 80 | 60, content centered, no vertical padding |
-| Table thumbnail (`screenshot`) | 31 x 62 | 31 x 48 (6 above and below) |
+| Table thumbnail (`screenshot`) | 31 x 62 | 31 x 48, then 28 x 48 empty grey placeholder (29 Nov) |
+| Table header (`header-row-h`, `text-table-header`) | 67, 16 Medium | 50, 14 Medium; Sr. No. centered (29 Nov) |
+| Pending Dev Keys columns | UI Mockup 138, Page 214 | `mockup` 191, `page` 172 (29 Nov) |
 | Left nav width (`nav-w`) | 379 | 330, then 232 (29 Nov) |
 | Title style (`text-title`) | 20 Medium | 18 Medium: brand name, modal title |
 | Page title (`text-page-title`) | 18 Medium | 16 Medium (29 Nov) |
