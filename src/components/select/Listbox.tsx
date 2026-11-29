@@ -198,7 +198,7 @@ export function Listbox({
           {selected?.label ?? placeholder ?? ""}
         </span>
         <span className="text-text-muted">
-          <Icon name="chevronDown" size={look === "selector" ? "md" : "field"} />
+          <Icon name="chevronDown" />
         </span>
       </button>
       {name ? <input type="hidden" name={name} value={value} /> : null}

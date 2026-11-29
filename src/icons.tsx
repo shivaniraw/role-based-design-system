@@ -96,13 +96,22 @@ const SIZE = { sm: "size-icon-sm", field: "size-icon-field", md: "size-icon", lg
 
 export interface IconProps {
   name: IconName;
-  /** sm 16, field 20 (select chevrons), md 24 (default), lg 36 (upload). */
+  /** sm 16, field 20, md 24 (default), lg 36 (upload). Leave it out to get the icon's own size. */
   size?: "sm" | "field" | "md" | "lg";
   spin?: boolean;
 }
 
+/** Icons that are always 20 x 20 (Figma, 29 Nov): chevrons, the lock and the globe. */
+const OWN_SIZE: Partial<Record<IconName, IconProps["size"]>> = {
+  chevronDown: "field",
+  chevronRight: "field",
+  lock: "field",
+  globe: "field",
+};
+
 /** Decorative icon. Color comes from the surrounding text color. */
-export function Icon({ name, size = "md", spin }: IconProps) {
+export function Icon({ name, size, spin }: IconProps) {
+  size = size ?? OWN_SIZE[name] ?? "md";
   return (
     <svg
       viewBox="0 0 24 24"

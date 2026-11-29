@@ -72,7 +72,6 @@
   /* ---- Sizes. "Figma" values come from the TMS Design System component specs. ---- */
   --spacing-control-h: 44px; /* Figma: buttons */
   --spacing-field-h: 40px; /* Figma: Text Input, Select Field, Checkbox Option */
-  --spacing-cell-input-h: 42px; /* Figma: dev key input in a table cell */
   --spacing-selector-h: 46px; /* Figma: App Selector */
   --spacing-textarea-h: 68px; /* Figma: Textarea Field */
   --spacing-tab-h: 56px; /* Figma: Tab */
@@ -81,7 +80,7 @@
   --spacing-header-row-h: 50px; /* Figma: Table Header Cell, one line of 14 Medium */
   --spacing-icon: 24px; /* Figma: Icon/* frame */
   --spacing-icon-sm: 16px;
-  --spacing-icon-field: 20px; /* Figma: chevron inside selects, left-nav item icons */
+  --spacing-icon-field: 20px; /* Figma: chevrons, lock, globe, left-nav item icons */
   --spacing-icon-lg: 36px; /* Figma: upload icon */
   --spacing-logo-w: 36px; /* Figma: Logo, 36 x 34 */
   --spacing-logo-h: 34px;
@@ -102,7 +101,6 @@
   --spacing-avatar: 30px; /* Figma: Avatar, 30 x 30 */
   --spacing-ring: 2px;
   --spacing-menu-max-h: 320px; /* dropdown menus scroll past this */
-  --spacing-cell-input-x: 6px; /* Figma exception: dev key input padding */
 
   /* ---- Colors (Figma component specs) ---- */
   --color-action: #4285f4; /* Google blue: buttons, active tab underline, focus */

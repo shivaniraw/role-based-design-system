@@ -14,7 +14,7 @@ export interface BreadcrumbProps {
 }
 
 /**
- * Figma: Top Bar breadcrumb. Home 24 (#757575), chevron 24 (#999999), title 16 Regular #5C5C5C (`breadcrumb` text role).
+ * Figma: Top Bar breadcrumb. Home 24 (#757575), chevron 20 (#999999), title 16 Regular #5C5C5C (`breadcrumb` text role).
  * Parts of one element, so the gap is `attached` (8).
  */
 export function Breadcrumb({ items, homeHref = "/" }: BreadcrumbProps) {

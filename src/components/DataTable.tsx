@@ -4,7 +4,7 @@ import { Checkbox, OptionBox } from "./Checkbox";
 import { NewBadge } from "./badges/NewBadge";
 import { BaseIconButton } from "./icon-buttons/BaseIconButton";
 import { CopyKeyButton } from "./icon-buttons/CopyKeyButton";
-import { TextArea } from "./Field";
+import { TextArea, TextField } from "./Field";
 import { Listbox, type SelectOption } from "./select/Listbox";
 
 /**
@@ -153,8 +153,8 @@ export function DropdownCell({
 }
 
 /**
- * Figma: dev key input. 42 tall, radius 6, 6 padding, Body/14, #999999 placeholder.
- * Border shows the state: #4C86F9 while empty (waiting for a key), #BDBDBD when filled, red on error.
+ * Developer key input in a table cell. It IS the design system's TextField (40 tall, same border, padding, text and
+ * states as every other input): blue "prompt" border while empty, red "error" when the key is taken.
  */
 export function InputCell({
   ariaLabel,
@@ -170,18 +170,12 @@ export function InputCell({
   onChange: (value: string) => void;
 }) {
   return (
-    <input
-      type="text"
-      dir="auto"
-      aria-label={ariaLabel}
-      aria-invalid={error || undefined}
+    <TextField
+      ariaLabel={ariaLabel}
       value={value}
       placeholder={placeholder}
-      onChange={(event) => onChange(event.target.value)}
-      className={cx(
-        "h-cell-input-h w-full min-w-zero rounded-badge border bg-surface-card px-cell-input-x text-body text-text outline-none placeholder:text-text-placeholder focus-visible:outline-2 focus-visible:outline-action",
-        error ? "border-feedback-error" : value === "" ? "border-action-strong" : "border-border-control",
-      )}
+      status={error ? "error" : value === "" ? "prompt" : "default"}
+      onChange={onChange}
     />
   );
 }
