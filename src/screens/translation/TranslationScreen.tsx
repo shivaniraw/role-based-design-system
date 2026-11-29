@@ -193,7 +193,8 @@ export function TranslationScreen({
               />
             }
           >
-            <Stack relation="region">
+            {/* Heading → filters → tabs are 28 apart (Figma, 29 Nov). */}
+            <Stack relation="group">
               <Split
                 minRelation="group"
                 align="start"
