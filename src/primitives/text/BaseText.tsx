@@ -3,13 +3,14 @@
 import type { BaseProps } from "../../tokens";
 import { cx } from "../../lib/cx";
 
-export type TextVariant = "large" | "breadcrumb" | "title" | "heading" | "input" | "body" | "label" | "table" | "caption";
+export type TextVariant = "large" | "breadcrumb" | "title" | "pageTitle" | "heading" | "input" | "body" | "label" | "table" | "caption";
 export type TextTone = "default" | "secondary" | "tertiary" | "muted" | "subtle" | "placeholder" | "action" | "error" | "success" | "onAction";
 export type TextWeight = "regular" | "medium";
 
 const SIZE: Record<TextVariant, string> = {
   large: "text-large",
   breadcrumb: "text-breadcrumb",
+  pageTitle: "text-page-title",
   input: "text-input",
   title: "text-title",
   heading: "text-heading",
@@ -22,6 +23,7 @@ const SIZE: Record<TextVariant, string> = {
 const DEFAULT_WEIGHT: Record<TextVariant, TextWeight> = {
   large: "regular",
   breadcrumb: "regular",
+  pageTitle: "medium",
   input: "regular",
   title: "medium",
   heading: "medium",

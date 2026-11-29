@@ -66,7 +66,7 @@ The breadcrumb page name ("Translation Management System") is 16px Regular, usin
 It is set inside the Breadcrumb component, so every screen that uses TopBar picks it up.
 
 ## Page title
-PageTitle is 18px Medium (`heading` text role). The old 24px `nav` size is no longer used and was removed.
+PageTitle is 16px Medium (`pageTitle` text role, 29 Nov). The old 24px `nav` size is no longer used and was removed.
 PageHeading lays out the back arrow and the title: the arrow sits in a box one title line tall, so it is
 centered on the title line. The version line sits 12px (`related`) under the title and lines up with the title text.
 
@@ -79,7 +79,8 @@ centered on the title line. The version line sits 12px (`related`) under the tit
 | Table row height (`row-h`) | 80 | 60, content centered, no vertical padding |
 | Table thumbnail (`screenshot`) | 31 x 62 | 31 x 48 (6 above and below) |
 | Left nav width (`nav-w`) | 379 | 330, then 232 (29 Nov) |
-| Title style (`text-title`) | 20 Medium | 18 Medium: brand name, page title, modal title |
+| Title style (`text-title`) | 20 Medium | 18 Medium: brand name, modal title |
+| Page title (`text-page-title`) | 18 Medium | 16 Medium (29 Nov) |
 | Nav tab text (`text-nav-item`) | 18 Regular | 14 Medium (29 Nov) |
 | Table dropdown (`DropdownCell`) | 16 Regular | 14 Regular (`text-body`), menu options too |
 | Input text (`text-input`) | 16 Regular | 14 Regular (29 Nov): inputs, selects, text areas. Table header keeps 16 Medium as `text-table-header` |

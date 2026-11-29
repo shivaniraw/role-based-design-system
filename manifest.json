@@ -115,7 +115,7 @@
       "name": "PageTitle",
       "kind": "text",
       "props": "children: string",
-      "use": "The page's one title, h1, 18 Medium. On a page with a back arrow, use PageHeading instead.",
+      "use": "The page's one title, h1, 16 Medium. On a page with a back arrow, use PageHeading instead.",
       "avoid": "",
       "figma": []
     },

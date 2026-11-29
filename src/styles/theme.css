@@ -179,8 +179,10 @@
   --text-large--line-height: 1.25;
   --text-nav-item: 14px; /* Figma: Nav tab/14 Medium: side nav item labels */
   --text-nav-item--line-height: 1.25;
-  --text-title: 18px; /* Figma: Title/18 Medium: brand name, page title, modal title */
+  --text-title: 18px; /* Figma: Title/18 Medium: brand name, modal title */
   --text-title--line-height: 1.25;
+  --text-page-title: 16px; /* Figma: 16 Medium: page title */
+  --text-page-title--line-height: 1.25;
   --text-heading: 18px; /* Section headings */
   --text-heading--line-height: 1.25;
   --text-breadcrumb: 16px; /* Figma: 16 Regular: top bar page name */
