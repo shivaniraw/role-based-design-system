@@ -94,16 +94,19 @@ export function LeftNav({
         <Box inset="control">
           <Logo name={appName} />
         </Box>
-        <AppSelector value={language} options={languageOptions} onChange={onLanguageChange} ariaLabel="Language" />
-        <Box inset="controlX">
-          <BaseText variant="label" tone="muted">
-            {sectionLabel}
-          </BaseText>
-        </Box>
-        <Stack relation="subtext" as="nav" aria-label={sectionLabel}>
-          {items.map((entry) => (
-            <NavItem key={entry.id} entry={entry} selected={entry.id === selectedId} onSelect={onSelect} />
-          ))}
+        {/* Language selector, "All Apps" and the nav list are 12 apart (`related`); the "All Apps" frame has 8 on top. */}
+        <Stack relation="related">
+          <AppSelector value={language} options={languageOptions} onChange={onLanguageChange} ariaLabel="Language" />
+          <div className="px-inset-control-x pt-nav-label-top">
+            <BaseText variant="label" tone="muted">
+              {sectionLabel}
+            </BaseText>
+          </div>
+          <Stack relation="subtext" as="nav" aria-label={sectionLabel}>
+            {items.map((entry) => (
+              <NavItem key={entry.id} entry={entry} selected={entry.id === selectedId} onSelect={onSelect} />
+            ))}
+          </Stack>
         </Stack>
       </Stack>
     </aside>

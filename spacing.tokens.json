@@ -119,6 +119,13 @@
       "$description": "Exception. Left/right inside the page card."
     }
   },
+  "nav-label": {
+    "inset-top": {
+      "$type": "dimension",
+      "$value": { "value": 8, "unit": "px" },
+      "$description": "Exception. Top padding of the \"All Apps\" frame in the left nav."
+    }
+  },
   "modal-footer": {
     "inset-y": {
       "$type": "dimension",
