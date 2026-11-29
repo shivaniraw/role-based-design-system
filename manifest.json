@@ -555,7 +555,7 @@
       "name": "TopBar",
       "kind": "navigation",
       "props": "breadcrumb, userName, userSubtitle",
-      "use": "72px top bar.",
+      "use": "56px top bar.",
       "avoid": "",
       "figma": [
         "32:124 Top Bar"

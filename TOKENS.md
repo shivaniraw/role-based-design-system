@@ -4,7 +4,7 @@
 - Spacing: all 8 gap relations and 9 insets and the 6 exceptions, from the OneHub spacing doc.
 - Brand blue `#4285F4` (you confirmed).
 - `#F6F6F6` neutral surface, `#424242` secondary text, radius 10, "Button/14 Medium" (read from Figma variables on Base Button; was 16 until 29 Nov).
-- Heights from Figma components: button 44, tab 56, top bar 72, avatar 44, left nav 330 wide.
+- Heights from Figma components: button 44, tab 56, top bar 56, avatar 30, left nav 232 wide (updated 29 Nov).
 
 ## Approximated from screenshots (verify against the Figma variables export)
 | Token | Used | Note |
@@ -62,7 +62,7 @@ Nav item labels are 14px Medium (`text-nav-item`); the "All Apps" heading is 20p
 selector is 20px.
 
 ## Top bar type
-The breadcrumb page name ("Translation Management System") is 20px Regular, using the `title` text role.
+The breadcrumb page name ("Translation Management System") is 16px Regular, using the `breadcrumb` text role.
 It is set inside the Breadcrumb component, so every screen that uses TopBar picks it up.
 
 ## Page title
@@ -78,16 +78,21 @@ centered on the title line. The version line sits 12px (`related`) under the tit
 |---|---|---|
 | Table row height (`row-h`) | 80 | 60, content centered, no vertical padding |
 | Table thumbnail (`screenshot`) | 31 x 62 | 31 x 48 (6 above and below) |
-| Left nav width (`nav-w`) | 379 | 330 |
+| Left nav width (`nav-w`) | 379 | 330, then 232 (29 Nov) |
 | Title style (`text-title`) | 20 Medium | 18 Medium: brand name, page title, modal title |
 | Nav tab text (`text-nav-item`) | 18 Regular | 14 Medium (29 Nov) |
 | Table dropdown (`DropdownCell`) | 16 Regular | 14 Regular (`text-body`), menu options too |
 | Input text (`text-input`) | 16 Regular | 14 Regular (29 Nov): inputs, selects, text areas. Table header keeps 16 Medium as `text-table-header` |
 | CTA text (`text-button`) | 16 Medium | 14 Medium (29 Nov): every button |
+| Left-nav item icons | 24 | 20 x 20 (29 Nov) |
+| Left-nav item side padding | 22 | 16 (29 Nov), so labels fit the 232 nav |
+| Top bar (`topbar-h`) | 72 | 56 (29 Nov) |
+| Avatar (`avatar`) | 44 | 30 x 30, letter 14 Medium (29 Nov) |
+| Breadcrumb page name (`text-breadcrumb`) | 20 Regular | 16 Regular (29 Nov) |
 | Tab label (`text-tab`) | 18 Medium | 16 Medium: Pending Dev Keys, Active Translations, Archived |
 | "All Apps" heading | 20 | Label 14 Medium, muted (as in Figma) |
 | Upload box (`upload-h`) | 100 | 140 |
 | Dashed stroke (`--dash-border-dashed`) | CSS dashed | 1px, dash 4, gap 2, drawn by the internal DashedOutline so it matches Figma |
 
-The 20px size the breadcrumb, app selector and avatar letter use is now its own token, `text-large`,
+The 20px size the app selector uses is its own token, `text-large` (the breadcrumb and avatar letter moved off it on 29 Nov),
 so changing the Title style doesn't move them. The old 28px `display` size is gone.

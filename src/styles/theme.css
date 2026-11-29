@@ -68,16 +68,16 @@
   --spacing-selector-h: 46px; /* Figma: App Selector */
   --spacing-textarea-h: 68px; /* Figma: Textarea Field */
   --spacing-tab-h: 56px; /* Figma: Tab */
-  --spacing-topbar-h: 72px; /* Figma: Top Bar */
+  --spacing-topbar-h: 56px; /* Figma: Top Bar */
   --spacing-row-h: 60px; /* Figma: Table Cell */
   --spacing-header-row-h: 67px; /* Figma: Table Header Cell */
   --spacing-icon: 24px; /* Figma: Icon/* frame */
   --spacing-icon-sm: 16px;
-  --spacing-icon-field: 20px; /* Figma: chevron inside selects */
+  --spacing-icon-field: 20px; /* Figma: chevron inside selects, left-nav item icons */
   --spacing-icon-lg: 36px; /* Figma: upload icon */
   --spacing-logo-w: 36px; /* Figma: Logo, 36 x 34 */
   --spacing-logo-h: 34px;
-  --spacing-nav-w: 330px; /* Figma: Left Nav bar */
+  --spacing-nav-w: 232px; /* Figma: Left Nav bar */
   --spacing-nav-item-h: 46px; /* Figma: Nav tabs, 46 in both states */
   --spacing-modal-w: 784px; /* Figma: 704 form + 40 panel inset each side */
   --spacing-screenshot-w: 31px; /* Figma: table thumbnail 31 x 48, 6 above and below in a 60 row */
@@ -91,7 +91,7 @@
   --spacing-checkbox: 18px; /* Figma: checkbox glyph inside its 24 frame */
   --spacing-upload-h: 140px; /* Figma: Image Upload in the modal, 704 x 140 */
   --spacing-toast-w: 416px; /* Figma: Toast / Success */
-  --spacing-avatar: 44px; /* Figma: Avatar */
+  --spacing-avatar: 30px; /* Figma: Avatar, 30 x 30 */
   --spacing-ring: 2px;
   --spacing-menu-max-h: 320px; /* dropdown menus scroll past this */
   --spacing-cell-input-x: 6px; /* Figma exception: dev key input padding */
@@ -175,7 +175,7 @@
   --font-weight-medium: 500;
   --font-weight-bold: 700; /* Figma: "Version 1" in the version pill */
 
-  --text-large: 20px; /* 20 Regular/Medium: top bar breadcrumb, app selector, avatar letter */
+  --text-large: 20px; /* 20 Medium: app selector */
   --text-large--line-height: 1.25;
   --text-nav-item: 14px; /* Figma: Nav tab/14 Medium: side nav item labels */
   --text-nav-item--line-height: 1.25;
@@ -183,6 +183,8 @@
   --text-title--line-height: 1.25;
   --text-heading: 18px; /* Section headings */
   --text-heading--line-height: 1.25;
+  --text-breadcrumb: 16px; /* Figma: 16 Regular: top bar page name */
+  --text-breadcrumb--line-height: 1.25;
   --text-tab: 16px; /* Figma: Tab/16 Medium: tab labels */
   --text-tab--line-height: 1.25;
   --text-input: 14px; /* Figma: Input/14 Regular: text inside inputs, selects and text areas */

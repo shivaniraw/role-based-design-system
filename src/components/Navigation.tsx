@@ -42,7 +42,7 @@ export interface NavEntry {
 }
 
 /**
- * Figma: Nav tabs (32:55). 46 tall, 22 side padding, 24 icon + 12 gap + 14px Medium #424242 (`text-nav-item`).
+ * Figma: Nav tabs (32:55). 46 tall, 16 side padding, 20 icon + 12 gap + 14px Medium #424242 (`text-nav-item`).
  * Selected: #F2F7FF fill, radius 8, blue text and icon.
  */
 function NavItem({ entry, selected, onSelect }: { entry: NavEntry; selected: boolean; onSelect: (id: string) => void }) {
@@ -52,11 +52,11 @@ function NavItem({ entry, selected, onSelect }: { entry: NavEntry; selected: boo
       aria-current={selected ? "page" : undefined}
       onClick={() => onSelect(entry.id)}
       className={cx(
-        "flex h-nav-item-h w-full cursor-pointer items-center gap-icon-label rounded-field px-inset-control-x text-left focus-visible:outline-2 focus-visible:-outline-offset-2 focus-visible:outline-action",
+        "flex h-nav-item-h w-full cursor-pointer items-center gap-icon-label rounded-field px-inset-container-x text-left focus-visible:outline-2 focus-visible:-outline-offset-2 focus-visible:outline-action",
         selected ? "bg-action-subtle text-action" : "text-text-secondary hover:bg-neutral-surface",
       )}
     >
-      <Icon name={entry.icon} />
+      <Icon name={entry.icon} size="field" />
       <span className="min-w-zero grow truncate text-nav-item font-medium tracking-nav">{entry.label}</span>
     </button>
   );
@@ -116,7 +116,7 @@ export interface TopBarProps {
   userSubtitle: string;
 }
 
-/** The 72px top bar. Content is centered, so there is no vertical padding. */
+/** The 56px top bar. Content is centered, so there is no vertical padding. */
 export function TopBar({ breadcrumb, userName, userSubtitle }: TopBarProps) {
   return (
     <header className="flex h-topbar-h shrink-0 items-center bg-surface-card px-inset-page">
