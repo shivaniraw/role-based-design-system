@@ -89,7 +89,7 @@ centered on the title line. The version line sits 12px (`related`) under the tit
 | Top bar (`topbar-h`) | 72 | 56 (29 Nov) |
 | Avatar (`avatar`) | 44 | 30 x 30, letter 14 Medium (29 Nov) |
 | Breadcrumb page name (`text-breadcrumb`) | 20 Regular | 16 Regular (29 Nov) |
-| Tab label (`text-tab`) | 18 Medium | 16 Medium: Pending Dev Keys, Active Translations, Archived |
+| Tab label (`text-tab`) | 18 Medium | 16, then 14 Medium (29 Nov): Pending Dev Keys, Active Translations, Archived |
 | "All Apps" heading | 20 | Label 14 Medium, muted (as in Figma) |
 | Upload box (`upload-h`) | 100 | 140 |
 | Dashed stroke (`--dash-border-dashed`) | CSS dashed | 1px, dash 4, gap 2, drawn by the internal DashedOutline so it matches Figma |

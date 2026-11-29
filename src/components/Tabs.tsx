@@ -19,7 +19,7 @@ export interface TabsProps {
 
 /**
  * Figma: Tabs (32:149) / Tab (32:148). #F1F7FF bar, tabs share the width, `group` apart (Figma 30).
- * Tab: 56 tall, Tab/16 Medium, 10 gap to the badge. Default: #757575 label, 2px #D9D9D9 underline.
+ * Tab: 56 tall, Tab/14 Medium, 10 gap to the badge. Default: #757575 label, 2px #D9D9D9 underline.
  * Selected: #4C86F9 label, 4px #4285F4 underline.
  */
 export function Tabs({ items, value, onChange, ariaLabel }: TabsProps) {
