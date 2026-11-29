@@ -18,9 +18,9 @@ export interface TabsProps {
 }
 
 /**
- * Figma: Tabs (32:149) / Tab (32:148). #F1F7FF bar, tabs share the width, `group` apart (Figma 30).
- * Tab: 56 tall, Tab/14 Medium, 10 gap to the badge. Default: #757575 label, 2px #D9D9D9 underline.
- * Selected: #4C86F9 label, 4px #4285F4 underline.
+ * Figma: Tabs (32:149) / Tab (32:148). #F1F7FF bar, tabs share the width, `related` apart (12, Figma 29 Nov).
+ * Tab: 56 tall, Tab/14 Medium, 10 gap to the badge. Default: #757575 label, no underline (a clear 2px keeps labels from shifting).
+ * Selected: #4C86F9 label, 2px #4285F4 underline.
  */
 export function Tabs({ items, value, onChange, ariaLabel }: TabsProps) {
   const refs = useRef<Array<HTMLButtonElement | null>>([]);
@@ -44,7 +44,7 @@ export function Tabs({ items, value, onChange, ariaLabel }: TabsProps) {
   };
 
   return (
-    <div role="tablist" aria-label={ariaLabel} className="flex gap-group bg-action-tint">
+    <div role="tablist" aria-label={ariaLabel} className="flex gap-related bg-action-tint">
       {items.map((item, index) => {
         const active = item.value === value;
         return (
@@ -62,8 +62,8 @@ export function Tabs({ items, value, onChange, ariaLabel }: TabsProps) {
             className={cx(
               "flex h-tab-h flex-1 cursor-pointer items-center justify-center gap-attached text-tab font-medium tracking-tab focus-visible:outline-2 focus-visible:-outline-offset-2 focus-visible:outline-action",
               active
-                ? "border-b-4 border-action text-action-strong"
-                : "border-b-2 border-border-tab text-text-muted hover:text-text-secondary",
+                ? "border-b-2 border-action text-action-strong"
+                : "border-b-2 border-transparent text-text-muted hover:text-text-secondary",
             )}
           >
             {item.label}
