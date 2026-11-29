@@ -18,9 +18,9 @@ const TRIGGER = {
     "h-field-h rounded-field border border-border bg-surface-card px-inset-field-x shadow-input text-input",
   /** Figma: Table Cell / Dropdown. 40 tall, #BDBDBD border, Dropdown shadow, Body/14 Regular #424242. */
   cell: "h-field-h rounded-field border border-border-control bg-surface-card px-inset-field-x shadow-dropdown text-body",
-  /** Figma: App Selector. 46 tall pill, #BEBEBE border, Selector shadow, 20 Medium #7C7C7C. */
+  /** Figma: App Selector. 46 tall pill, #BEBEBE border, no shadow, Body/14 Medium #7C7C7C. */
   selector:
-    "h-selector-h rounded-pill border border-border-dashed bg-surface-card pl-inset-control-x pr-inset-container-x shadow-selector text-large font-medium",
+    "h-selector-h rounded-pill border border-border-dashed bg-surface-card pl-inset-control-x pr-inset-container-x text-body font-medium",
 } as const;
 
 const VALUE_TONE = {

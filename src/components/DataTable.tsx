@@ -1,7 +1,6 @@
 import type { ReactNode } from "react";
 import { cx } from "../lib/cx";
 import { Checkbox, OptionBox } from "./Checkbox";
-import { BaseBadge } from "./badges/BaseBadge";
 import { NewBadge } from "./badges/NewBadge";
 import { BaseIconButton } from "./icon-buttons/BaseIconButton";
 import { CopyKeyButton } from "./icon-buttons/CopyKeyButton";
@@ -201,8 +200,9 @@ export function CheckboxCell({
 
 /**
  * A developer key shown as a chip with a "copy key" button.
- * `flag` marks keys that changed recently: "new" shows a yellow "New" pill on the chip's top-right corner; "updated" a green dot
- * there that turns into a green "Updated" pill when the cell is hovered.
+ * `flag` marks keys that changed recently (Figma): "updated" is a 10px green dot centered on the chip's top-left corner;
+ * "new" is the yellow "New" pill, 5 left of the chip and overlapping its top edge by 4. Both float, so the chip,
+ * the row and the copy button don't move.
  */
 export function DevKeyCell({
   devKey,
@@ -214,49 +214,32 @@ export function DevKeyCell({
   onCopy?: () => void;
 }) {
   return (
-    <div className="group flex items-center gap-related">
-      <div className="relative min-w-zero grow">
-        <div
-          dir="auto"
-          title={devKey}
-          className={cx(
-            "break-words rounded-badge border border-border bg-neutral-surface px-inset-badge-x py-subtext text-caption text-text-secondary",
-            flag === "new" && "pt-new-badge-clear",
-          )}
-        >
-          {devKey}
+    <div className="flex items-center gap-related">
+      <div className="flex min-w-zero grow flex-col items-start">
+        <div className="relative max-w-full">
+          <div
+            dir="auto"
+            title={devKey}
+            className="break-words rounded-badge border border-border bg-neutral-surface px-inset-badge-x py-subtext text-caption text-text-secondary"
+          >
+            {devKey}
+          </div>
+          {flag === "updated" ? (
+            <span
+              role="img"
+              aria-label="Recently updated"
+              className="absolute top-zero left-zero size-status-dot -translate-x-1/2 -translate-y-1/2 rounded-pill bg-feedback-success"
+            />
+          ) : null}
+          {flag === "new" ? (
+            <span className="absolute -top-new-pill-top -left-new-pill-left">
+              <NewBadge />
+            </span>
+          ) : null}
         </div>
-        {flag === "new" ? (
-          <span className="absolute -top-subtext -right-subtext">
-            <NewBadge />
-          </span>
-        ) : null}
-        {flag === "updated" ? <UpdatedMarker /> : null}
       </div>
       <CopyKeyButton label={`Copy key ${devKey}`} onClick={onCopy} />
     </div>
-  );
-}
-
-/**
- * Recently updated key: a green dot on the chip's top-right corner. Hovering (or focusing) the cell
- * turns the dot into a green "Updated" pill growing from the same corner.
- */
-function UpdatedMarker() {
-  return (
-    <>
-      <span
-        role="img"
-        aria-label="Recently updated"
-        className="absolute -top-ring right-subtext size-attached rounded-pill bg-feedback-success transition duration-150 group-hover:scale-0 group-hover:opacity-0 group-focus-within:scale-0 group-focus-within:opacity-0 motion-reduce:transition-none"
-      />
-      <span
-        aria-hidden="true"
-        className="absolute -top-subtext -right-subtext origin-top-right scale-0 opacity-0 transition duration-150 group-hover:scale-100 group-hover:opacity-100 group-focus-within:scale-100 group-focus-within:opacity-100 motion-reduce:transition-none"
-      >
-        <BaseBadge look="positive">Updated</BaseBadge>
-      </span>
-    </>
   );
 }
 

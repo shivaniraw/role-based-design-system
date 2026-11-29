@@ -63,7 +63,11 @@
   --spacing-modal-top: 36px; /* Figma: above the modal title */
   --spacing-modal-bottom: 20px; /* Figma: below the modal buttons */
   --spacing-nav-label-top: 8px; /* Figma: top padding of the "All Apps" frame in the left nav */
-  --spacing-new-badge-clear: 18px; /* dev key chip: top padding that starts the text below the New pill on its top-right corner */
+  --spacing-status-dot: 10px; /* Figma: green "recently updated" dot on a dev key chip */
+  --spacing-new-pill-w: 38px; /* Figma: "New" pill, 38 x 21 */
+  --spacing-new-pill-h: 21px;
+  --spacing-new-pill-top: 17px; /* "New" pill sits 17 above the chip's top edge (overlaps it by 4) */
+  --spacing-new-pill-left: 5px; /* and 5 left of the chip */
 
   /* ---- Sizes. "Figma" values come from the TMS Design System component specs. ---- */
   --spacing-control-h: 44px; /* Figma: buttons */
@@ -149,7 +153,7 @@
 
   --color-brand-red: #ea4335; /* avatar ring only */
   --color-brand-yellow: #fbbc05;
-  --color-badge-new: #fbbc05; /* Figma: "New" pill on a new developer key (dark text on it) */
+  --color-badge-new: #ffcc00; /* Figma: "New" pill on a new developer key (white 12 Bold text) */
   --color-brand-green: #34a853;
 
   --color-overlay: rgb(0 0 0 / 0.4);
@@ -171,7 +175,6 @@
   --shadow-popover: 0 8px 24px rgb(0 0 0 / 0.16);
   --shadow-input: 0 0 2px rgb(0 0 0 / 0.1); /* Figma: Shadow/Input */
   --shadow-dropdown: 0 0 4px rgb(0 0 0 / 0.1); /* Figma: Shadow/Dropdown */
-  --shadow-selector: 0 0 4px 1px rgb(0 0 0 / 0.1); /* Figma: Shadow/Selector */
 
   /* ---- Type (Google Sans; "Button/16 Medium" confirmed in Figma) ---- */
   --font-sans: "Google Sans", "Product Sans", "Noto Sans", system-ui, "Segoe UI",
@@ -180,7 +183,7 @@
   --font-weight-medium: 500;
   --font-weight-bold: 700; /* Figma: "Version 1" in the version pill */
 
-  --text-large: 20px; /* 20 Medium: app selector */
+  --text-large: 20px; /* 20: large text role (the app selector moved to 14 Medium on 29 Nov) */
   --text-large--line-height: 1.25;
   --text-nav-item: 14px; /* Figma: Nav tab/14 Medium: side nav item labels */
   --text-nav-item--line-height: 1.25;
