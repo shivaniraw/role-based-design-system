@@ -33,7 +33,7 @@ export function ActiveTranslationsTable({ rows, onChange, onCopyKey, onOpen }: A
     {
       key: "preProd",
       header: "Apply on Pre-Prod Env",
-      width: "sm",
+      width: "env",
       cell: (row) => (
         <EnvironmentCell
           environment="Pre-Prod"
@@ -47,7 +47,7 @@ export function ActiveTranslationsTable({ rows, onChange, onCopyKey, onOpen }: A
     {
       key: "prod",
       header: "Apply on Prod Env",
-      width: "sm",
+      width: "env",
       cell: (row) => (
         <EnvironmentCell
           environment="Prod"

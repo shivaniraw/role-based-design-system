@@ -235,6 +235,7 @@
   --spacing-col-4xl: 300px;
   --spacing-col-mockup: 191px; /* Figma: "UI Mockup Screenshot" column */
   --spacing-col-page: 172px; /* Figma: "Page" column */
+  --spacing-col-env: 182px; /* "Apply on Pre-Prod Env" / "Apply on Prod Env": the one-line 14 Medium label + 16 padding each side */
   --spacing-hairline: 1px;
 }
 
