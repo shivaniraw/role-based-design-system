@@ -66,8 +66,8 @@
   --spacing-status-dot: 10px; /* Figma: green "recently updated" dot on a dev key chip */
   --spacing-new-pill-w: 38px; /* Figma: "New" pill, 38 x 21 */
   --spacing-new-pill-h: 21px;
-  --spacing-new-pill-top: 17px; /* "New" pill sits 17 above the chip's top edge (overlaps it by 4) */
-  --spacing-new-pill-left: 5px; /* and 5 left of the chip */
+  --spacing-new-pill-top: 15px; /* "New" pill sits 15 above the chip's top edge (overlaps it by 6) */
+  --spacing-new-pill-side: 5px; /* and 5 past the chip's right edge */
 
   /* ---- Sizes. "Figma" values come from the TMS Design System component specs. ---- */
   --spacing-control-h: 44px; /* Figma: buttons */

@@ -198,8 +198,8 @@ export function CheckboxCell({
 
 /**
  * A developer key shown as a chip with a "copy key" button.
- * `flag` marks keys that changed recently (Figma): "updated" is a 10px green dot centered on the chip's top-left corner;
- * "new" is the yellow "New" pill, 5 left of the chip and overlapping its top edge by 4. Both float, so the chip,
+ * `flag` marks keys that changed recently (Figma): "updated" is a 10px green dot centered on the chip's top-right corner;
+ * "new" is the yellow "New" pill, 5 past the chip's right edge and overlapping its top edge by 6. Both float, so the chip,
  * the row and the copy button don't move.
  */
 export function DevKeyCell({
@@ -226,11 +226,11 @@ export function DevKeyCell({
             <span
               role="img"
               aria-label="Recently updated"
-              className="absolute top-zero left-zero size-status-dot -translate-x-1/2 -translate-y-1/2 rounded-pill bg-feedback-success"
+              className="absolute top-zero right-zero size-status-dot translate-x-1/2 -translate-y-1/2 rounded-pill bg-feedback-success"
             />
           ) : null}
           {flag === "new" ? (
-            <span className="absolute -top-new-pill-top -left-new-pill-left">
+            <span className="absolute -top-new-pill-top -right-new-pill-side">
               <NewBadge />
             </span>
           ) : null}
