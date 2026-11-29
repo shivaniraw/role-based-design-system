@@ -28,7 +28,7 @@ Look at the two things on either side of the gap, then check these IN ORDER and 
 | 4 | `choices` | 20 | Big clickable boxes in a set (Prod / Pre-Prod boxes); tabs → the table under them. Not between tabs |
 | 5 | `related` | 12 | A pair that does one job; items in a list; a heading and its list. Not tabs |
 | 6 | `group` | 28 | Different groups in the same area (field to field, filter to filter, tab to tab, tabs to table) |
-| 7 | `region` | 44 | Main blocks of a modal or card (header, filters, content, footer) |
+| 7 | `region` | 44 | Main blocks of a card. A modal's header, form and footer are 20 apart, built into Modal |
 | 8 | `section` | 80 | Different sections of a page |
 
 - The same relationship gets the same relation, vertical or horizontal.

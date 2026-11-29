@@ -63,6 +63,7 @@
       "use": "A pair that does one job; items in a list; a heading and the list it names. Not tabs",
       "examples": [
         "label -> input",
+        "tab <-> tab",
         "page title -> its Version row",
         "cards in a list",
         "All Apps -> its list",
@@ -74,20 +75,17 @@
       "px": 28,
       "use": "Different groups in the same area, stacked or side by side",
       "examples": [
+        "page header -> search row",
+        "filters -> tabs",
         "field -> field",
         "filter <-> filter",
-        "tab <-> tab",
-        "tabs -> table",
         "page title <-> action buttons (minimum)"
       ]
     },
     "region": {
       "px": 44,
-      "use": "The main blocks of a modal or card",
+      "use": "The main blocks of a card",
       "examples": [
-        "modal title -> form -> buttons",
-        "page header -> search row",
-        "filters -> tabs",
         "table -> footer buttons (minimum)"
       ]
     },

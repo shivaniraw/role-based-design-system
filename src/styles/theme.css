@@ -59,6 +59,7 @@
   --spacing-option-card-y: 8px;
   --spacing-card-x: 26px;
   --spacing-modal-footer-y: 8px;
+  --spacing-modal-gap: 20px; /* Figma: header → form → footer inside a modal */
   --spacing-nav-label-top: 8px; /* Figma: top padding of the "All Apps" frame in the left nav */
   --spacing-new-badge-clear: 18px; /* dev key chip: top padding that starts the text below the New pill on its top-right corner */
 

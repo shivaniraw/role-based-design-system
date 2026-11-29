@@ -13,7 +13,7 @@ export const RELATIONS = [
   "choices", // 20 - big clickable boxes in a set (option boxes); tabs → their table
   "related", // 12 - a pair doing one job, list items, a heading and its list
   "group", // 28 - different groups in the same area (field to field, tab to tab)
-  "region", // 44 - main blocks of a modal or card
+  "region", // 44 - main blocks of a card (a modal uses its own 20 `modal-gap`)
   "section", // 80 - different sections of a page
 ] as const;
 export type Relation = (typeof RELATIONS)[number];
