@@ -149,7 +149,7 @@ export function DropdownCell({
   value: string;
   onChange: (value: string) => void;
 }) {
-  return <Listbox look="cell" ariaLabel={ariaLabel} options={options} value={value} onChange={onChange} />;
+  return <Listbox look="field" ariaLabel={ariaLabel} options={options} value={value} onChange={onChange} />;
 }
 
 /**

@@ -95,7 +95,8 @@ centered on the title line. The version line sits 12px (`related`) under the tit
 | Breadcrumb page name (`text-breadcrumb`) | 20 Regular | 16 Regular (29 Nov) |
 | Tabs | 28 apart, 4px selected underline, 2px grey under the rest | 12 apart (`related`), 2px selected underline, no line under the rest (29 Nov) |
 | Modal | 40 all round, region 44 | 32 above the title, 20 between header/form/footer, 20 below the buttons; buttons centered (20 above and below) in a full-width bar with a soft top shadow (29 Nov) |
-| Language selector (FR) | 20 Medium, Selector shadow | 14 Medium, no shadow (29 Nov) |
+| Language selector (FR) | 20 Medium, Selector shadow | Same border, shadow and 14 Regular text as every dropdown; keeps its 46 tall pill shape (29 Nov) |
+| Table dropdown (`DropdownCell`) border/shadow | #BDBDBD, Dropdown shadow | Identical to every other dropdown: #E0E0E0, Input shadow (29 Nov) |
 | Dev key markers | — | Updated: 10px green dot centered on the chip's top-left corner. New: 38 x 21 #FFCC00 pill, white 12 Bold, 17 above the chip and 5 to its left. Both float; nothing moves (29 Nov) |
 | Chevron, lock and globe icons | 24 (20 in selects) | 20 x 20 everywhere (29 Nov) |
 | Dev key input in a table | its own 42 tall input | the shared TextField: 40 tall, same border, padding and text as every input (29 Nov) |

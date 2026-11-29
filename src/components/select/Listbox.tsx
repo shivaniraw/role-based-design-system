@@ -13,20 +13,17 @@ export interface SelectOption {
 
 /** Trigger looks. Each matches one Figma component. */
 const TRIGGER = {
-  /** Figma: Select Field Input. 40 tall, #E0E0E0 border, Input shadow, 16 Regular. */
+  /** Every dropdown on a page, in a modal and in a table. 40 tall, 8 corners, #E0E0E0 border, Input shadow, 14 Regular. */
   field:
     "h-field-h rounded-field border border-border bg-surface-card px-inset-field-x shadow-input text-input",
-  /** Figma: Table Cell / Dropdown. 40 tall, #BDBDBD border, Dropdown shadow, Body/14 Regular #424242. */
-  cell: "h-field-h rounded-field border border-border-control bg-surface-card px-inset-field-x shadow-dropdown text-body",
-  /** Figma: App Selector. 46 tall pill, #BEBEBE border, no shadow, Body/14 Medium #7C7C7C. */
+  /** The language selector (FR) in the left nav: the same border, shadow and text as `field`, but a 46 tall pill. */
   selector:
-    "h-selector-h rounded-pill border border-border-dashed bg-surface-card pl-inset-control-x pr-inset-container-x text-body font-medium",
+    "h-selector-h rounded-pill border border-border bg-surface-card pl-inset-control-x pr-inset-container-x shadow-input text-input",
 } as const;
 
 const VALUE_TONE = {
   field: "text-text",
-  cell: "text-text-secondary",
-  selector: "text-text-subtle",
+  selector: "text-text",
 } as const;
 
 export interface ListboxProps {
@@ -228,8 +225,7 @@ export function Listbox({
                     onPointerEnter={() => setActive(index)}
                     onClick={() => choose(index)}
                     className={cx(
-                      "flex h-field-h cursor-pointer items-center",
-                      look === "cell" ? "text-body" : "text-input",
+                      "flex h-field-h cursor-pointer items-center text-input",
                       look === "selector" ? "px-inset-control-x" : "px-inset-field-x",
                       isSelected ? "font-medium text-action" : "text-text-secondary",
                       index === active ? "bg-action-subtle" : isSelected && "bg-action-tint",
