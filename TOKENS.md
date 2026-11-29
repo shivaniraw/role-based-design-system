@@ -93,7 +93,7 @@ centered on the title line. The version line sits 12px (`related`) under the tit
 | Top bar (`topbar-h`) | 72 | 56 (29 Nov) |
 | Avatar (`avatar`) | 44 | 30 x 30, letter 14 Medium (29 Nov) |
 | Breadcrumb page name (`text-breadcrumb`) | 20 Regular | 16 Regular (29 Nov) |
-| Tabs | 28 apart, 4px selected underline, 2px grey under the rest | 12 apart (`related`), 2px selected underline, no line under the rest (29 Nov) |
+| Tabs | 28 apart, 4px selected underline, 2px grey under the rest | 12 apart (`related`), 40 tall with 8 bottom padding, 2px blue underline when selected and 2px #D9D9D9 under the rest (29 Nov) |
 | Modal | 40 all round, region 44 | 32 above the title, 20 between header/form/footer, 20 below the buttons; buttons centered (20 above and below) in a full-width bar with a soft top shadow (29 Nov) |
 | Language selector (FR) | 20 Medium, Selector shadow | Same border, shadow and 14 Regular text as every dropdown; keeps its 46 tall pill shape (29 Nov) |
 | Table dropdown (`DropdownCell`) border/shadow | #BDBDBD, Dropdown shadow | Identical to every other dropdown: #E0E0E0, Input shadow (29 Nov) |

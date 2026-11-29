@@ -74,7 +74,8 @@
   --spacing-field-h: 40px; /* Figma: Text Input, Select Field, Checkbox Option */
   --spacing-selector-h: 46px; /* Figma: App Selector */
   --spacing-textarea-h: 68px; /* Figma: Textarea Field */
-  --spacing-tab-h: 56px; /* Figma: Tab */
+  --spacing-tab-h: 40px; /* Figma: Tab (29 Nov) */
+  --spacing-tab-bottom: 8px; /* Figma: Tab bottom padding, above the underline */
   --spacing-topbar-h: 56px; /* Figma: Top Bar */
   --spacing-row-h: 70px; /* Figma: Table Cell (29 Nov) */
   --spacing-header-row-h: 50px; /* Figma: Table Header Cell, one line of 14 Medium */
