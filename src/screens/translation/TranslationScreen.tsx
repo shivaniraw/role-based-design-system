@@ -234,7 +234,8 @@ export function TranslationScreen({
                 ) : null}
               </Stack>
 
-              <Stack relation="group">
+              {/* Tabs → their table: 20 (Figma, 29 Nov). */}
+              <Stack relation="choices">
                 <Tabs items={tabs} value={tab} onChange={(value) => setTab(value as TabValue)} ariaLabel="Translation status" />
                 {tab === "keys" ? (
                   <PendingKeysTable rows={pendingKeys} duplicateKey={rejectedKey} onChange={updatePendingKey} onEditDevKeys={() => undefined} />

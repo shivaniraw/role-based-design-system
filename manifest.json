@@ -54,7 +54,8 @@
       "px": 20,
       "use": "Big clickable boxes in a set. Not tabs",
       "examples": [
-        "Prod <-> Pre-Prod option boxes"
+        "Prod <-> Pre-Prod option boxes",
+        "tabs -> the table under them"
       ]
     },
     "related": {

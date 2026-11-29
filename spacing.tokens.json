@@ -18,7 +18,7 @@
     "choices": {
       "$type": "dimension",
       "$value": { "value": 20, "unit": "px" },
-      "$description": "Between big clickable boxes in a set. Examples: Prod ↔ Pre-Prod option boxes. Not for tabs (use spacing/group)."
+      "$description": "Between big clickable boxes in a set. Examples: Prod ↔ Pre-Prod option boxes, tabs → the table under them. Not for tabs (use spacing/group)."
     },
     "related": {
       "$type": "dimension",
