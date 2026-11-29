@@ -76,7 +76,7 @@ export interface LeftNavProps {
 
 /**
  * Figma: Left Nav bar (32:63). 330 wide, white, 1px right border, inset 16 across / 14 down.
- * Brand, selector, "All Apps" and the list are `group` apart (Figma shows ~30); items are `related` apart (12: items in a list).
+ * Brand, selector, "All Apps" and the list are `group` apart (Figma shows ~30); items are `subtext` apart (6).
  */
 export function LeftNav({
   appName,
@@ -100,7 +100,7 @@ export function LeftNav({
             {sectionLabel}
           </BaseText>
         </Box>
-        <Stack relation="related" as="nav" aria-label={sectionLabel}>
+        <Stack relation="subtext" as="nav" aria-label={sectionLabel}>
           {items.map((entry) => (
             <NavItem key={entry.id} entry={entry} selected={entry.id === selectedId} onSelect={onSelect} />
           ))}

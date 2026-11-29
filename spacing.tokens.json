@@ -3,7 +3,7 @@
     "subtext": {
       "$type": "dimension",
       "$value": { "value": 6, "unit": "px" },
-      "$description": "A line of text and the smaller line under it that describes it. Examples: User Name → Admin, an input → its helper line."
+      "$description": "A line of text and the smaller line under it that describes it. Examples: left-nav items, User Name → Admin, an input → its helper line."
     },
     "icon-label": {
       "$type": "dimension",
@@ -23,7 +23,7 @@
     "related": {
       "$type": "dimension",
       "$value": { "value": 12, "unit": "px" },
-      "$description": "A pair that does one job, items in a list, or a heading and the list it names. Examples: label → input, page title → its Version row, nav items, cards in a list, All Apps → its list, back icon → page title, two buttons side by side. Not for tabs → their content (use spacing/group)."
+      "$description": "A pair that does one job, items in a list, or a heading and the list it names. Examples: label → input, page title → its Version row, cards in a list, All Apps → its list, back icon → page title, two buttons side by side. Not for tabs → their content (use spacing/group)."
     },
     "group": {
       "$type": "dimension",

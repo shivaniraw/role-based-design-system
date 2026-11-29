@@ -25,6 +25,7 @@
       "px": 6,
       "use": "A line of text and the smaller line under it",
       "examples": [
+        "left-nav items",
         "User Name -> Admin",
         "input -> its helper or error line"
       ]
@@ -62,7 +63,6 @@
       "examples": [
         "label -> input",
         "page title -> its Version row",
-        "nav items",
         "cards in a list",
         "All Apps -> its list",
         "back icon -> page title",
